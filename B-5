@@ -1,0 +1,24 @@
+#include <iostream>
+#include <vector>
+using namespace std;
+
+int main() {
+    vector<double> precios = {100.0, 250.0, 80.0, 320.0, 45.0};
+
+    // Aplicar 10% de descuento con for clásico
+    for (int i = 0; i < precios.size(); i++) {
+        precios[i] = precios[i] - (precios[i] * 0.10);
+    }
+
+    // Verificar si está vacío antes de imprimir
+    if (precios.empty()) {
+        cout << "La lista está vacía." << endl;
+    } else {
+        cout << "Precios con descuento aplicado:\n";
+        for (double precio : precios) {
+            cout << "$" << precio << endl;
+        }
+    }
+
+    return 0;
+}
